@@ -6,7 +6,7 @@ venv/
 __pycache__/
 *.pyc
 
-# Configuração local
+# Configuração local (senhas)
 .env
 
 # Dados gerados (podem ser recriados pelo gerador)
