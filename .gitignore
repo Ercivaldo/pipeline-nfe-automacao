@@ -6,7 +6,7 @@ venv/
 __pycache__/
 *.pyc
 
-# Segredos e configuração local (senhas nunca vão para o GitHub)
+# Configuração local
 .env
 
 # Dados gerados (podem ser recriados pelo gerador)
@@ -17,3 +17,6 @@ logs/
 # Editor e sistema
 .vscode/
 Thumbs.db
+
+
+
