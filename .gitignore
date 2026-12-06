@@ -1,0 +1,19 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Segredos e configuração local (senhas nunca vão para o GitHub)
+.env
+
+# Dados gerados (podem ser recriados pelo gerador)
+data/
+output/
+logs/
+
+# Editor e sistema
+.vscode/
+Thumbs.db
